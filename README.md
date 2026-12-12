@@ -79,6 +79,9 @@ SmartHomeManagementSystem/
 ├── Controllable.java
 └── Adjustable.java
 ```
+##Project Report
+https://ap.wps.com/cms/docs/d/cbMastZRA9GAxVOX?platform=pc&refer=copylink&sa=601.1359
+
 ## Live Website
 https://nahinur369-glitch.github.io/Smart-Home-Mangment-System/
 
