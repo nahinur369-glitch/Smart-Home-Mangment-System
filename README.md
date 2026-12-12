@@ -27,11 +27,7 @@ The Smart Home Management System is a console-based Java application developed u
 ## Project Structure
 The source code contains 14 Java files organized for the Smart Home Management System.
 
-## How to Run
-1. Download or clone this repository.
-2. Open Eclipse IDE.
-3. Import the Java project or create a Java project and add the source files.
-4. Run `Main.java`.
+
 
 ## Demo Login
 - Username: `admin`
